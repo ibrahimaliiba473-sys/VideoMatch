@@ -1,0 +1,6 @@
+{
+  "name": "VideoMatch",
+  "description": "AI-powered matchmaking and collaboration tools for local content creators and small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
